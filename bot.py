@@ -8,7 +8,7 @@ from openai import AsyncOpenAI
 # ================= КОНФИГУРАЦИЯ =================
 BOT_TOKEN = "8600152743:AAEV-_sCmGpsVuuRxLfh0Yt9AadcaDRpSHo"
 GLM_API_KEY = "sk-dEN9JSOtr8JjITQMP56QEQzdt29GkYmQWjCVTW0TzEpnZXDf"
-MODEL_ID = "gw/gpt-5-5-mini"  # Укажи нужный ID модели
+MODEL_ID = "gk/grok-4.20-reasoning"  # Укажи нужный ID модели
 # ===============================================
 
 bot = Bot(token=BOT_TOKEN)
